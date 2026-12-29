@@ -60,4 +60,12 @@
         <path d="M3 4h18v16H3z" fill="none" stroke="currentColor" stroke-width="2"/>
         <path d="m7 9 3 3-3 3m6 0h4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
     </symbol>
+    <symbol id="ssh" viewBox="0 0 24 24">
+        <path d="M3 4h18v13H3zM8 17v3m8-3v3M6 20h12" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        <path d="m7 8 3 2.5L7 13m6 0h3" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    </symbol>
+    <symbol id="vnc" viewBox="0 0 24 24">
+        <path d="M3 4h18v13H3zM8 17v3m8-3v3M6 20h12" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        <path d="M7.5 9h2m5 0h2m-7 0 2.5 3 2.5-3m-5 4h5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"/>
+    </symbol>
 </svg>

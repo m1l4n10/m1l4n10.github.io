@@ -312,6 +312,8 @@ html {
 .stack-chip__icon--git { color: #d28265; }
 .stack-chip__icon--docker { color: #6ba8c7; }
 .stack-chip__icon--terminal { color: #a1a1a5; }
+.stack-chip__icon--ssh { color: #8ca9c7; }
+.stack-chip__icon--vnc { color: #a99acb; }
 
 @keyframes stack-marquee-scroll {
     to {

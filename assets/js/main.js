@@ -17,7 +17,9 @@ const technologies = [
     { name: 'Git', icon: 'git', tone: 'git' },
     { name: 'Linux', icon: 'linux', tone: 'linux' },
     { name: 'Docker', icon: 'docker', tone: 'docker' },
-    { name: 'Terminal · basic', icon: 'terminal', tone: 'terminal' },
+    { name: 'Terminal', icon: 'terminal', tone: 'terminal' },
+    { name: 'SSH', icon: 'ssh', tone: 'ssh' },
+    { name: 'VNC', icon: 'vnc', tone: 'vnc' },
 ];
 
 const socialLinks = [
