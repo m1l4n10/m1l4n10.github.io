@@ -1,0 +1,200 @@
+.site-header {
+    position: relative;
+    z-index: 10;
+    display: flex;
+    box-sizing: border-box;
+    align-items: center;
+    justify-content: space-between;
+    width: calc(100% - 2rem);
+    max-width: 66rem;
+    height: 3.75rem;
+    margin: 0.8rem auto 2.5rem;
+    padding: 0 0.25rem;
+    color: #a1a1aa;
+    border: 0;
+    border-bottom: 1px solid rgba(212, 212, 218, 0.1);
+    border-radius: 0;
+    font: 0.7rem/1.5 system-ui, sans-serif;
+    background: transparent;
+}
+
+.site-header__menu-toggle {
+    display: none;
+}
+
+.site-header__brand {
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+    color: #e4e4e7;
+    font-size: 0.8rem;
+    text-decoration: none;
+}
+
+.site-header__brand span {
+    color: #77777f;
+}
+
+.site-header__nav {
+    display: flex;
+    align-items: center;
+    gap: 1.35rem;
+}
+
+.site-header__nav a {
+    color: #a1a1aa;
+    font-size: 0.8rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 160ms ease, border-color 160ms ease, background-color 160ms ease;
+}
+
+.site-header__nav a:not(.site-header__github)::before,
+.site-header__nav a:not(.site-header__github)::after {
+    display: inline-block;
+    color: #d4d4d8;
+    opacity: 0;
+    transition: opacity 160ms ease, transform 160ms ease;
+}
+
+.site-header__nav a:not(.site-header__github)::before {
+    content: "[";
+    margin-right: 0.35rem;
+    transform: translateX(4px);
+}
+
+.site-header__nav a:not(.site-header__github)::after {
+    content: "]";
+    margin-left: 0.35rem;
+    transform: translateX(-4px);
+}
+
+.site-header__nav a:not(.site-header__github):hover,
+.site-header__nav a:not(.site-header__github):focus-visible {
+    color: #e4e4e7;
+}
+
+.site-header__nav a:not(.site-header__github):hover::before,
+.site-header__nav a:not(.site-header__github):hover::after,
+.site-header__nav a:not(.site-header__github):focus-visible::before,
+.site-header__nav a:not(.site-header__github):focus-visible::after {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.site-header__github {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.35rem 0.65rem;
+    border: 1px solid rgba(212, 212, 218, 0.18);
+    border-radius: 0.45rem;
+}
+
+.site-header__github svg {
+    width: 0.9rem;
+    height: 0.9rem;
+    fill: currentColor;
+}
+
+.site-header__github:hover,
+.site-header__github:focus-visible {
+    color: #ededf0;
+    border-color: rgba(212, 212, 218, 0.35);
+    background-color: rgba(212, 212, 218, 0.06);
+}
+
+@media (max-width: 640px) {
+    .site-header {
+        justify-content: space-between;
+        padding: 0 0.75rem;
+    }
+
+    .site-header__menu-toggle {
+        display: grid;
+        width: 2.75rem;
+        height: 2.75rem;
+        place-content: center;
+        gap: 0.3rem;
+        padding: 0;
+        border: 1px solid transparent;
+        border-radius: 0.5rem;
+        color: #d4d4d8;
+        background: transparent;
+        cursor: pointer;
+    }
+
+    .site-header__menu-toggle:hover,
+    .site-header__menu-toggle:focus-visible {
+        border-color: rgba(212, 212, 218, 0.22);
+        background: rgba(255, 255, 255, 0.05);
+    }
+
+    .site-header__menu-toggle span {
+        display: block;
+        width: 1.15rem;
+        height: 1px;
+        background: currentColor;
+        transition: transform 160ms ease, opacity 160ms ease;
+    }
+
+    .site-header.is-menu-open .site-header__menu-toggle span:first-child {
+        transform: translateY(0.4rem) rotate(45deg);
+    }
+
+    .site-header.is-menu-open .site-header__menu-toggle span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .site-header.is-menu-open .site-header__menu-toggle span:last-child {
+        transform: translateY(-0.4rem) rotate(-45deg);
+    }
+
+    .site-header__nav {
+        position: absolute;
+        top: calc(100% + 0.5rem);
+        right: 0;
+        left: 0;
+        z-index: 20;
+        display: none;
+        align-items: stretch;
+        flex-direction: column;
+        gap: 0.2rem;
+        padding: 0.5rem;
+        border: 1px solid rgba(212, 212, 218, 0.13);
+        border-radius: 0.75rem;
+        background: rgba(15, 15, 18, 0.97);
+        box-shadow: 0 16px 35px rgba(0, 0, 0, 0.35);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+    }
+
+    .site-header.is-menu-open .site-header__nav {
+        display: flex;
+    }
+
+    .site-header__nav a:not(.site-header__github) {
+        display: flex;
+        min-height: 2.75rem;
+        align-items: center;
+        padding: 0 0.75rem;
+        border-radius: 0.4rem;
+    }
+
+    .site-header__nav a:not(.site-header__github):hover,
+    .site-header__nav a:not(.site-header__github):focus-visible {
+        background: rgba(212, 212, 218, 0.06);
+    }
+
+    .site-header__github {
+        min-height: 2.75rem;
+        justify-content: center;
+        margin-top: 0.2rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .site-header__menu-toggle span {
+        transition: none;
+    }
+}
